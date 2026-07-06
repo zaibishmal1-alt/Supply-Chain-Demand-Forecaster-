@@ -1,0 +1,6 @@
+pandas 
+numpy 
+scikit-learn
+pyqt5
+joblib
+matplotlib
